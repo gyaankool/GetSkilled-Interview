@@ -165,8 +165,7 @@ function DetailsPopup({
           </div>
           <h3 className="text-sm mt-3 font-medium">Select an Interviewer:</h3>
           <div className="relative flex items-center mt-1">
-            {/* Interviewer selection commented out */}
-            {/* <div
+            <div
               id="slider-3"
               className=" h-36 pt-1 overflow-x-scroll scroll whitespace-nowrap scroll-smooth scrollbar-hide w-[27.5rem]"
             >
@@ -206,13 +205,8 @@ function DetailsPopup({
                   </CardTitle>
                 </div>
               ))}
-            </div> */}
-            <div className="w-[27.5rem] h-36 flex items-center justify-center border-2 border-dashed border-gray-300 rounded-lg">
-              <p className="text-gray-500 text-sm">No interviewers available</p>
             </div>
-          </div>
-            {/* Navigation arrows commented out */}
-            {/* {interviewers.length > 4 ? (
+            {interviewers.length > 4 ? (
               <div className="flex-row justify-center ml-3 mb-1 items-center space-y-6">
                 <ChevronRight
                   className="opacity-50 cursor-pointer hover:opacity-100"
@@ -227,7 +221,8 @@ function DetailsPopup({
               </div>
             ) : (
               <></>
-            )} */}
+            )}
+          </div>
           <h3 className="text-sm font-medium">Objective:</h3>
           <Textarea
             value={objective}

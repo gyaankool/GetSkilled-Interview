@@ -193,7 +193,7 @@ function Dashboard() {
                   <div className="text-center p-4 bg-gray-50 rounded-lg">
                     <p className="text-gray-600">
                       Contact{" "}
-                      <span className="font-semibold text-blue-600">founders@folo-up.co</span>{" "}
+                      <span className="font-semibold text-blue-600">f</span>{" "}
                       to upgrade your plan.
                     </p>
                   </div>
